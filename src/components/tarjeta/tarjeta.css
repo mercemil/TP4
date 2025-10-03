@@ -1,0 +1,69 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+.ppal {
+  background-color: rgb(150, 112, 121);
+}
+
+
+h1 {
+  margin: 0%;
+  font-family: "Red Hat Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 8vw;
+  text-align: center;
+  color: rgb(0, 0, 0); opacity: 20%;
+}
+
+
+img {
+  max-width: 100%; 
+  height: auto; 
+}
+
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center; 
+  justify-content: center;
+  gap:1% ; 
+}
+
+
+.columna {
+  width: 30%;
+  justify-content: space-evenly;  
+  background: #d9d2d4;
+  text-align: center; 
+  border-radius: 15px; 
+  filter:drop-shadow(2px 2px 2px #2626268c) ; 
+  padding: 1%; 
+  margin: 1%; 
+}
+
+
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column; 
+  }
+  .columna {
+    width: 100%; 
+  }
+}
+
+
+.tit {
+  font-size: 3rem; 
+  font-family: "Red Hat Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 80%; 
+  color: rgb(160, 95, 117);
+  padding: auto;
+  margin: auto; 
+}
